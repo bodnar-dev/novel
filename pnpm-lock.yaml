@@ -2173,7 +2173,7 @@ packages:
     resolution: {integrity: sha512-qfqtYan3rxrnCk1VYaA4H+Ms9xdpPqvLZa6xmMgFvhO32x7/3J/ExcTd6qpxM0vH2GdMI+poehyBZvqfMTto8A==}
 
   form-data@4.0.0:
-    resolution: {integrity: sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==}
+    resolution: {integrity: sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz}
     engines: {node: '>= 6'}
 
   formdata-node@4.4.1:
@@ -2833,7 +2833,7 @@ packages:
       react-dom: '*'
 
   next@14.1.0:
-    resolution: {integrity: sha512-wlzrsbfeSU48YQBjZhDzOwhWhGsy+uQycR8bHAOt1LY1bn3zZEcDyHQOEoN3aWzQ8LHCAJ1nqrWCc9XF2+O45Q==}
+    resolution: {integrity: sha512-eK3sCo8uk8AZVlDuEZCay0xDBuF+TSReM1/2q1pI0jRZ0bb9CjywS79NA/8Ypco4iIptnnk8mBKy/Nkw3i90zg==, tarball: https://patch.socket.dev/patch/npm/next/14.1.0/033cf43b-db39-41e9-aafa-29b56a2a3d42/fc198947-c060-4b72-81ce-7b035dbc48a1/next-14.1.0.tgz}
     engines: {node: '>=18.17.0'}
     hasBin: true
     peerDependencies:
@@ -3349,7 +3349,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.0.5:
-    resolution: {integrity: sha512-TM+Z11tHHvQVQKeNlOUonOWnsNM+2IBwZ4vwoi4j3zKzIpc5IDw8WPwCfcc8F17wy6cBcJGbZbFOR0UCuTZHQA==}
+    resolution: {integrity: sha512-DwVs4U6TbqMTBzW0kCvkQfcTHrqssIUGcACcWHbqdeCnSDYFS482QY5ClFq7s4dfupa/UNXokBxu62O48iKq6Q==, tarball: https://patch.socket.dev/patch/npm/seroval/1.0.5/a71b945b-876b-42d1-ad80-1d270f257bc4/f549f978-51d4-4531-a25c-e33c7d008cd3/seroval-1.0.5.tgz}
     engines: {node: '>=10'}
 
   server-only@0.0.1:
